@@ -123,7 +123,7 @@ end
 function pidot --wraps=pi --description 'pi in ~/.dotfiles'
     __pi_in ~/.dotfiles $argv
 end
-function piagent --wraps=pi --description 'pi in ~/.agents'
+function piconfig --wraps=pi --description 'pi in ~/.agents'
     __pi_in ~/.agents $argv
 end
 if set -q DOTFILES_HEADLESS
