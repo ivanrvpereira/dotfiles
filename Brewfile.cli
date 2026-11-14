@@ -113,6 +113,7 @@ brew "watchman"      # Watch for changes and reload dev server
 brew "poppler"       # PDF utilities
 brew "mkcert"        # Local HTTPS development certificates
 brew "dive"          # Docker image layer explorer
+brew "terraform-mcp-server" # Terraform Registry MCP server (used by pi)
 
 # Secret Detection
 brew "gitleaks"      # Secret scanning tool (primary)
