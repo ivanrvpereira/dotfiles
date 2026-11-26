@@ -3,7 +3,6 @@ cask_args appdir: "/Applications"
 # Entertainment
 cask "spotify", args: { require_sha: false }
 cask "iina"
-cask "vlc"
 brew "yt-dlp"       # YouTube downloader
 
 # Communication
@@ -29,7 +28,6 @@ cask "obsidian"
 cask "cyberduck"
 
 # macOS Mods
-cask "battery"          # Battery management (laptop only)
 
 # Mac App Store
 mas "Endel", id: 1346247457

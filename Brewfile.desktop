@@ -32,7 +32,6 @@ cask "visual-studio-code"
 cask "zed"
 cask "markedit"         # Markdown editor
 cask "dbeaver-community"
-cask "postman"
 
 # VS Code extensions
 vscode "github.codespaces"
@@ -59,8 +58,6 @@ cask "cmux"
 #############################################################
 
 cask "orbstack"
-cask "devpod"       # Development environments
-cask "openinterminal" # Finder button, opens directory in terminal
 cask "qlmarkdown"     # Quick Look previews for Markdown files
 cask "sloth"          # Shows open files/sockets by process
 cask "openlogi"       # Lightweight Logitech Options+ alternative
@@ -74,7 +71,6 @@ cask "anomalyco/tap/hex", trusted: true # Local voice dictation
 
 cask "1password"
 cask "tailscale-app"  # Tailscale GUI app
-cask "proxyman"
 
 #############################################################
 # Productivity and macOS Desktop                            #
