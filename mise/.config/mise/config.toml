@@ -18,6 +18,9 @@ uv = "latest"
 bun = "latest"
 pnpm = "latest"
 "npm:@llamaindex/liteparse" = "latest"
+# Cloudflare CLI (whole Cloudflare API). Deploy Wrangler projects with Wrangler until `cf migrate`.
+# Pinned: mise's "latest" skips pre-releases and picks the old 0.x beta. Use "latest" once 1.0 is final.
+"npm:cf" = "1.0.0-rc.6"
 # OpenCode V2 (registry: aqua:anomalyco/opencode). Hex's Annotate "Send to…" and Modes rewriting need its local service.
 opencode = "latest"
 ruff = "latest"
