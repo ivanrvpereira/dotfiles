@@ -28,7 +28,6 @@ cask "google-chrome"
 # Editors and Developer GUI Apps                            #
 #############################################################
 
-cask "pycharm"
 cask "visual-studio-code"
 cask "zed"
 cask "markedit"         # Markdown editor

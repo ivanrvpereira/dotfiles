@@ -56,7 +56,6 @@ brew "fio"          # Flexible I/O tester and benchmarking
 brew "glances"      # System monitoring tool
 brew "goaccess"     # Web log analyzer and viewer
 brew "gping"        # Interactive ping tool, with graph
-brew "speedtest-cli" # Command line speed test utility
 
 #############################################################
 # CLI Development Suites                                    #
@@ -105,7 +104,6 @@ brew "mise"           # Runtime manager (asdf rust clone)
 brew "uv"
 brew "devcontainer"  # Dev Container CLI
 brew "duckdb"         # Analytical database
-brew "gemini-cli", link: false # Google Gemini CLI
 brew "git-extras"    # Extra git commands for common tasks
 brew "git-lfs"       # Git large file storage
 brew "terminal-notifier" # Trigger Mac notifications from terminal
@@ -139,6 +137,7 @@ brew "yazi"
 
 cask "1password-cli"
 cask "codex"         # OpenAI Codex CLI
+cask "antigravity-cli" # Google Antigravity CLI (agy)
 # claude-code: managed via native installer (~/.local/bin/claude), not Homebrew
 cask "ngrok"
 brew "iproute2mac"   # MacOS port of netstat and ifconfig
