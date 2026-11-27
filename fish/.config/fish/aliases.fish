@@ -185,3 +185,13 @@ alias secret-scan-history='gitleaks git --source . --verbose --redact'
 alias secret-scan-verified='trufflehog filesystem . --only-verified'
 alias hooks-install='pre-commit install'
 alias hooks-run='pre-commit run --all-files'
+
+# crabbox: macOS's system DNS lookup times out on bare tailnet names
+# (crabbox-<slug>), so Tailscale-only leases never become ready. Go's own
+# resolver reads the tailnet search domain from /etc/resolv.conf and works.
+# Scoped to crabbox so other Go tools keep the macOS resolver.
+if test (uname) = Darwin; and command -q crabbox
+    function crabbox --wraps=crabbox --description 'crabbox with the pure-Go DNS resolver'
+        GODEBUG=netdns=go command crabbox $argv
+    end
+end
