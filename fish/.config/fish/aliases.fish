@@ -176,6 +176,56 @@ if not set -q DOTFILES_HEADLESS
     end
 end
 
+# Export secrets from the active fnox config into the current shell on demand.
+# Mirrors `opx`: values stay in this shell only until it exits or `fnx -u` unloads them.
+# Pass secret names to resolve only those keys, or `-P <profile>` to pick a profile.
+if command -q fnox
+    function fnx --description 'Export fnox secrets into this shell; -u unloads, optional KEYs or -P profile'
+        argparse u/unload 'P/profile=+' -- $argv; or return 1
+        if set -q _flag_unload
+            set -q __fnx_loaded[1]; or begin; echo "Nothing loaded by fnx in this shell"; return 0; end
+            for n in $__fnx_loaded
+                set -eg $n
+            end
+            echo "Unloaded: $__fnx_loaded"
+            set -eg __fnx_loaded
+            return 0
+        end
+
+        set -l fnox_args
+        for p in $_flag_profile
+            set -a fnox_args -P $p
+        end
+        set -a fnox_args export -f json
+        if test (count $argv) -gt 0
+            set -a fnox_args -- $argv
+        else
+            set -a fnox_args --all
+        end
+
+        set -l json (fnox $fnox_args | string collect)
+        test $pipestatus[1] -eq 0; or return 1
+
+        set -l pairs (printf '%s' "$json" | jq -j '.secrets | to_entries[] | "\(.key)\u0000\(.value)\u0000"' | string split0)
+        test $pipestatus[2] -eq 0; or return 1
+        # string split0 keeps a trailing empty element after the final NUL.
+        if test (count $pairs) -gt 0; and test -z "$pairs[-1]"
+            set -e pairs[-1]
+        end
+        test (count $pairs) -ge 2; or begin; echo "No secrets in active fnox config"; return 0; end
+
+        set -l loaded
+        for i in (seq 1 2 (count $pairs))
+            set -l k $pairs[$i]
+            set -l v $pairs[(math $i + 1)]
+            set -gx $k $v
+            set -a loaded $k
+            contains -- $k $__fnx_loaded; or set -g __fnx_loaded $__fnx_loaded $k
+        end
+        echo "Loaded from fnox: $loaded"
+    end
+end
+
 #############################################################
 # SECRET DETECTION
 #############################################################
