@@ -115,7 +115,7 @@ GitHub's browser-created commits use GitHub account settings, not the local Git 
 | Layer | Tool | What it manages | Config |
 |-------|------|----------------|--------|
 | **Global CLI tools** | Homebrew (`brew bundle`) | bat, fd, rg, eza, fzf, lazygit, shell/dev tools | `Brewfile.cli` |
-| **Desktop tools** | Homebrew (`brew bundle`) | GUI apps, fonts, VS Code extensions, macOS desktop integrations | `Brewfile.desktop` |
+| **Desktop tools** | Homebrew (`brew bundle`) | GUI apps, fonts, macOS desktop integrations | `Brewfile.desktop` |
 | **Personal tools** | Homebrew (`brew bundle`) | optional personal apps and Mac App Store apps | `Brewfile.personal` |
 | **Language runtimes & dev tools** | mise | node, python, go, rust, java, lua, uv, gh, jq, just, ruff, black | `mise/.config/mise/config.toml` |
 | **Python CLI tools** | mise (`pipx:` backend) | poetry, shell-gpt, markitdown, etc. | `mise/.config/mise/config.toml` |

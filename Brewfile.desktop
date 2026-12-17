@@ -1,4 +1,4 @@
-# GUI applications, fonts, VS Code extensions, and macOS desktop integrations.
+# GUI applications, fonts, and macOS desktop integrations.
 
 cask_args appdir: "/Applications"
 
@@ -28,23 +28,9 @@ cask "google-chrome"
 # Editors and Developer GUI Apps                            #
 #############################################################
 
-cask "visual-studio-code"
 cask "zed"
 cask "markedit"         # Markdown editor
 cask "dbeaver-community"
-
-# VS Code extensions
-vscode "github.codespaces"
-vscode "github.vscode-github-actions"
-vscode "kevinrose.vsc-python-indent"
-vscode "ms-azuretools.vscode-containers"
-vscode "ms-azuretools.vscode-docker"
-vscode "ms-kubernetes-tools.vscode-kubernetes-tools"
-vscode "ms-vscode-remote.remote-containers"
-vscode "njpwerner.autodocstring"
-vscode "redhat.vscode-yaml"
-vscode "usernamehw.errorlens"
-vscode "vscodevim.vim"
 
 #############################################################
 # Terminals                                                 #

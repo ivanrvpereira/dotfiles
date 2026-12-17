@@ -160,7 +160,7 @@ mkcert
 # bun, uv, node, python, go, rust, java, lua -> mise
 # yazi, navi, doggo, dua-cli, duckdb         -> mise/cargo/GitHub releases depending on host
 # jira-cli, acli, krr, runpodctl, ubi        -> vendor installers or GitHub releases
-# 1Password, Tailscale, ngrok                -> vendor apt repositories if needed
+# 1Password, Tailscale                       -> vendor apt repositories if needed
 
 #############################################################
 # Intentionally omitted / obsolete                          #

@@ -1,4 +1,4 @@
-# Core CLI and developer tools. GUI apps, fonts, and VS Code extensions live in Brewfile.desktop.
+# Core CLI and developer tools. GUI apps and fonts live in Brewfile.desktop.
 
 cask_args appdir: "/Applications"
 
@@ -139,5 +139,4 @@ cask "1password-cli"
 cask "codex"         # OpenAI Codex CLI
 cask "antigravity-cli" # Google Antigravity CLI (agy)
 # claude-code: managed via native installer (~/.local/bin/claude), not Homebrew
-cask "ngrok"
 brew "iproute2mac"   # MacOS port of netstat and ifconfig

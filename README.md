@@ -82,7 +82,7 @@ Dotfiles are organized as **GNU Stow packages** — each directory maps to `$HOM
 ├── bin/              → Scripts (in PATH via ~/.dotfiles/bin)
 ├── Brewfile          → Compatibility wrapper for CLI + desktop Homebrew bundles
 ├── Brewfile.cli      → Core CLI and developer Homebrew tools
-├── Brewfile.desktop  → GUI apps, fonts, VS Code extensions, desktop integrations
+├── Brewfile.desktop  → GUI apps, fonts, desktop integrations
 ├── Brewfile.personal → Optional personal apps and Mac App Store apps
 ├── Aptfile           → Ubuntu/Debian development server packages
 ├── mise-linux-tools.txt → Linux-only mise tools also installed by Brewfile.cli on macOS
@@ -110,7 +110,7 @@ stow -D fish
 | Layer | Tool | Manages | Config |
 |-------|------|---------|--------|
 | **macOS CLI packages** | Homebrew | CLI tools, shells, terminal/dev utilities | `Brewfile.cli` |
-| **macOS desktop packages** | Homebrew | GUI apps, fonts, VS Code extensions, desktop integrations | `Brewfile.desktop` |
+| **macOS desktop packages** | Homebrew | GUI apps, fonts, desktop integrations | `Brewfile.desktop` |
 | **Personal packages** | Homebrew | Optional personal apps and Mac App Store apps | `Brewfile.personal` |
 | **Ubuntu/Debian server packages** | apt | headless CLI/dev/server tools | `Aptfile` |
 | **Linux-only fast CLIs** | mise wrappers | gh, awscli, gitleaks, yq, kubectl, etc. | `mise-linux-tools.txt` + `bin/install-linux-mise-tools` |
